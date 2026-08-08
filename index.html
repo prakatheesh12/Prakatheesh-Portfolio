@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakatheesh S | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Prakatheesh S, Electronics & Communication Engineer specializing in IoT, Embedded Systems, and Web Development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+
+<body>
+    <!-- Background: Dot Grid + Glow Orbs -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb" id="orb-1"></div>
+    <div class="glow-orb" id="orb-2"></div>
+    <div class="glow-orb" id="orb-3"></div>
+    <div class="glow-orb" id="orb-4"></div>
+
+    <!-- Sakura Petals -->
+    <span class="sakura-petal petal-1"></span>
+    <span class="sakura-petal petal-2"></span>
+    <span class="sakura-petal petal-3"></span>
+    <span class="sakura-petal petal-4"></span>
+    <span class="sakura-petal petal-5"></span>
+    <span class="sakura-petal petal-6"></span>
+    <span class="sakura-petal petal-7"></span>
+    <span class="sakura-petal petal-8"></span>
+    <span class="sakura-petal petal-9"></span>
+    <span class="sakura-petal petal-10"></span>
+    <span class="sakura-petal petal-11"></span>
+    <span class="sakura-petal petal-12"></span>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>
+                <span class="logo-text">Prakatheesh</span>
+                <span class="logo-accent">/&gt;</span>
+            </a>
+            <nav class="nav">
+                <a href="#about" class="nav-link" data-i18n="nav-about">About</a>
+                <a href="#projects" class="nav-link" data-i18n="nav-projects">Projects</a>
+                <a href="#experience" class="nav-link" data-i18n="nav-experience">Experience</a>
+                <a href="#skills" class="nav-link" data-i18n="nav-skills">Skills</a>
+                <a href="#certifications" class="nav-link" data-i18n="nav-certifications">Certificates</a>
+                <a href="Prakatheesh S - Resume.pdf" target="_blank" class="nav-link" data-i18n="nav-resume">Resume</a>
+                <a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <div class="controls">
+                    <button id="lang-btn" class="control-btn" aria-label="Switch Language" title="Switch Language">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                        <span id="lang-text">JA</span>
+                    </button>
+                    <button id="theme-btn" class="control-btn" aria-label="Toggle Theme" title="Toggle Theme">
+                        <!-- Moon Icon (for dark mode, switches to light) -->
+                        <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                        <!-- Sun Icon (hidden by default, shown in light mode) -->
+                        <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" style="display:none;">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                    </button>
+                </div>
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-toggle" class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div id="mobile-nav" class="mobile-nav">
+        <a href="#about" class="mobile-nav-link" data-i18n="nav-about">About</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav-projects">Projects</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav-experience">Experience</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="nav-skills">Skills</a>
+        <a href="#certifications" class="mobile-nav-link" data-i18n="nav-certifications">Certificates</a>
+        <a href="Prakatheesh S - Resume.pdf" target="_blank" class="mobile-nav-link" data-i18n="nav-resume">Resume</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav-contact">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <div class="greeting-badge">
+                    <span id="dynamic-greeting" data-i18n="hero-welcome">Hello, Welcome</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="gradient-text" data-i18n="hero-name">Prakatheesh S</span>
+                </h1>
+                <h2 class="hero-subtitle" data-i18n="hero-tagline">Embedded IoT Student | Electronics & Communication
+                    Engineering Undergrad</h2>
+                <p class="hero-description" data-i18n="hero-desc">
+                    An enthusiastic student specializing in Embedded Systems and IoT. Passionate about hardware
+                    architecture (STM32, ESP32), sensor networks, and bridging them with sleek frontend React.js
+                    interfaces. JLPT N5 certified in Japanese.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" data-i18n="hero-cta-projects">View Projects</a>
+                    <a href="Prakatheesh S - Resume.pdf" target="_blank" class="btn btn-secondary"
+                        data-i18n="hero-cta-resume">View Resume</a>
+                    <a href="#contact" class="btn btn-tertiary" data-i18n="hero-cta-contact">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-photo-wrapper">
+                    <div class="photo-ring photo-ring-1"></div>
+                    <div class="photo-ring photo-ring-2"></div>
+                    <div class="profile-photo-frame">
+                        <img src="prakatheesh.jpg" alt="Prakatheesh S" class="profile-photo">
+                    </div>
+                    <div class="photo-badge">
+                        <span class="badge-dot"></span>
+                        <span data-i18n="photo-badge">Embedded Engineer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="section" id="about">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                <span data-i18n="about-title">About & Education</span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-text-card card">
+                    <h3 data-i18n="about-subtitle">Who I Am</h3>
+                    <p data-i18n="about-p1">
+                        I am currently pursuing my Bachelor of Engineering in Electronics and Communication Engineering
+                        (BE.ECE) at Sri Eshwar College of Engineering. My core focus lies at the intersection of
+                        embedded hardware engineering and responsive software interfaces.
+                    </p>
+                    <p data-i18n="about-p2">
+                        I love building end-to-end IoT systems, analyzing analog/digital signals, and crafting
+                        pixel-perfect, interactive web applications using React.js. I have a natural curiosity for new
+                        technologies and cultures, which drove me to pass the Japanese Language Proficiency Test N5.
+                    </p>
+                    <div class="coding-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">700+</span>
+                            <span class="stat-lbl" data-i18n="stat-skillrack">SkillRack Problems</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">120+</span>
+                            <span class="stat-lbl" data-i18n="stat-codechef">CodeChef Solved</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">40+</span>
+                            <span class="stat-lbl" data-i18n="stat-leetcode">LeetCode Solved</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-card card">
+                    <h3 class="card-heading-accent" data-i18n="education-title">Education</h3>
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2024 - 2028</span>
+                                <h4 data-i18n="edu-college">Sri Eshwar College of Engineering</h4>
+                                <p class="timeline-subtitle" data-i18n="edu-college-degree">BE.ECE (Electronics and
+                                    Communication Engineering)</p>
+                                <span class="badge badge-accent">CGPA: 8.58 <span class="badge-sub"
+                                        data-i18n="edu-college-cgpa-sub">(Till 4th Sem)</span></span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023 - 2024</span>
+                                <h4 data-i18n="edu-hsc">Akshaya Academy Matric Higher Secondary School</h4>
+                                <p class="timeline-subtitle" data-i18n="edu-hsc-degree">HSC (Higher Secondary
+                                    Certificate)</p>
+                                <span class="badge badge-secondary">94.6%</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021 - 2022</span>
+                                <h4 data-i18n="edu-sslc">Christian Matriculation Higher Secondary School</h4>
+                                <p class="timeline-subtitle" data-i18n="edu-sslc-degree">SSLC (Secondary School Leaving
+                                    Certificate)</p>
+                                <span class="badge badge-secondary">74.4%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                <span data-i18n="projects-title">Featured Projects</span>
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <span class="project-category" data-i18n="proj1-cat">IoT & Embedded Systems</span>
+                    </div>
+                    <h3 class="project-title" data-i18n="proj1-title">Smart Water Quality Management System</h3>
+                    <p class="project-description" data-i18n="proj1-desc">
+                        Developed a Smart Water Quality Management System designed to automatically monitor and manage
+                        household water safety using advanced sensors. Implemented real-time water analysis, automated
+                        diversion of unsafe water, and filter integration for reuse.
+                    </p>
+                    <div class="project-tags">
+                        <span>IoT</span>
+                        <span>Sensors</span>
+                        <span>Water Analysis</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                                <line x1="12" y1="22.08" x2="12" y2="12" />
+                            </svg>
+                        </div>
+                        <span class="project-category" data-i18n="proj2-cat">IoT & Machine Learning</span>
+                    </div>
+                    <h3 class="project-title" data-i18n="proj2-title">Smart Waste Segregation System</h3>
+                    <p class="project-description" data-i18n="proj2-desc">
+                        Developed a smart waste segregation system using ESP32-CAM, ESP32, and Edge Impulse ML to
+                        automatically classify waste as organic, recyclable, or hazardous. Integrated image-based
+                        classification, sensor detection, and servo-based sorting for real-time automated waste
+                        management.
+                    </p>
+                    <div class="project-tags">
+                        <span>ESP32-CAM</span>
+                        <span>Edge Impulse ML</span>
+                        <span>Image Classification</span>
+                        <span>Servos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Internships Section -->
+        <section class="section" id="experience">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                <span data-i18n="exp-title">Internships & Achievements</span>
+            </h2>
+            <div class="exp-grid">
+                <!-- Internships Card -->
+                <div class="card exp-card">
+                    <h3 class="card-heading-accent" data-i18n="exp-internship-title">Internships</h3>
+                    <div class="exp-item">
+                        <div class="exp-item-header">
+                            <span class="exp-company">Digiri.AI</span>
+                            <span class="exp-duration" data-i18n="exp-internship-date">Completed</span>
+                        </div>
+                        <h4 class="exp-position" data-i18n="exp-internship-role">React.js & Cloud Intern</h4>
+                        <p class="exp-details" data-i18n="exp-internship-details">
+                            Gained hands-on experience in React.js for frontend web development and AWS Cloud
+                            fundamentals, including basic deployment concepts.
+                        </p>
+                    </div>
+                </div>
+                <!-- Achievements Card -->
+                <div class="card exp-card">
+                    <h3 class="card-heading-accent" data-i18n="exp-achievements-title">Key Accomplishments</h3>
+                    <ul class="achievements-list">
+                        <li>
+                            <div class="ach-title" data-i18n="ach1-title">Caterpillar Tech Challenge 2025</div>
+                            <div class="ach-desc" data-i18n="ach1-desc">Shortlisted for Round 2 (Top 30 teams among
+                                1,500+ teams).</div>
+                        </li>
+                        <li>
+                            <div class="ach-title" data-i18n="ach2-title">Embeddathon 2025</div>
+                            <div class="ach-desc" data-i18n="ach2-desc">Shortlisted for Finals (On-Campus hardware
+                                hackathon).</div>
+                        </li>
+                        <li>
+                            <div class="ach-title" data-i18n="ach3-title">Phantom Detection (PSG Tech)</div>
+                            <div class="ach-desc" data-i18n="ach3-desc">Finalist in AIML Phantom detection hackathon.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="ach-title" data-i18n="ach4-title">Japanese Language Proficiency Test (JLPT)
+                            </div>
+                            <div class="ach-desc" data-i18n="ach4-desc">Successfully certified in JLPT N5 level.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" id="skills">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                <span data-i18n="skills-title">Technical Skills</span>
+            </h2>
+            <div class="skills-grid-wrapper">
+                <!-- Card 1: Languages -->
+                <div class="skill-card card">
+                    <div class="skill-card-header">
+                        <div class="skill-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3 data-i18n="skills-lang-title">Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Web Technologies -->
+                <div class="skill-card card">
+                    <div class="skill-card-header">
+                        <div class="skill-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <h3 data-i18n="skills-web-title">Web Technologies</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Microcontrollers & Hardware -->
+                <div class="skill-card card">
+                    <div class="skill-card-header">
+                        <div class="skill-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/></svg>
+                        </div>
+                        <h3 data-i18n="skills-mcu-title">Microcontrollers &amp; Hardware</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ESP32</span>
+                        <span class="skill-tag">STM32</span>
+                        <span class="skill-tag">Arduino Uno</span>
+                        <span class="skill-tag">PIC16</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: IDEs & Simulators -->
+                <div class="skill-card card">
+                    <div class="skill-card-header">
+                        <div class="skill-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </div>
+                        <h3 data-i18n="skills-ide-title">IDEs &amp; Simulators</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Arduino IDE</span>
+                        <span class="skill-tag">MPLAB X IDE</span>
+                        <span class="skill-tag">Eclipse</span>
+                        <span class="skill-tag">Multisim</span>
+                        <span class="skill-tag">LTspice</span>
+                    </div>
+                </div>
+
+                <!-- Card 5: Tools & Others -->
+                <div class="skill-card card">
+                    <div class="skill-card-header">
+                        <div class="skill-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3 data-i18n="skills-tools-title">Tools &amp; Others</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">GitHub / Git</span>
+                        <span class="skill-tag">AWS Cloud</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">PowerPoint</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="section" id="certifications">
+            <h2 class="section-title">
+                <span class="title-number">05.</span>
+                <span data-i18n="certs-title">Certifications</span>
+            </h2>
+            <div class="certs-grid">
+                <div class="cert-card card">
+                    <div class="cert-year">2026</div>
+                    <h3 class="cert-name" data-i18n="cert-mcu">Bit Microcontrollers: Architecture of the PIC16</h3>
+                    <div class="cert-issuer">Microchip University</div>
+                </div>
+                <div class="cert-card card">
+                    <div class="cert-year">2026</div>
+                    <h3 class="cert-name" data-i18n="cert-mplab">Introduction to MPLAB® X IDE</h3>
+                    <div class="cert-issuer">Microchip University</div>
+                </div>
+                <div class="cert-card card">
+                    <div class="cert-year">2025</div>
+                    <h3 class="cert-name" data-i18n="cert-java">The Complete Java Programmer: From Scratch To Advanced
+                    </h3>
+                    <div class="cert-issuer">Udemy</div>
+                </div>
+                <div class="cert-card card">
+                    <div class="cert-year">2025</div>
+                    <h3 class="cert-name" data-i18n="cert-analog">Analog Circuits From Scratch</h3>
+                    <div class="cert-issuer">Udemy</div>
+                </div>
+                <div class="cert-card card">
+                    <div class="cert-year">2025</div>
+                    <h3 class="cert-name" data-i18n="cert-c">Certified in C Beginner Course</h3>
+                    <div class="cert-issuer">LinkedIn Learning</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <h2 class="section-title">
+                <span class="title-number">06.</span>
+                <span data-i18n="contact-title">Get In Touch</span>
+            </h2>
+            <div class="contact-card card">
+                <h3 class="contact-heading" data-i18n="contact-heading">Let's build something amazing together!</h3>
+                <p class="contact-desc" data-i18n="contact-desc">
+                    I am currently open to internship opportunities, research collaborations, and projects in IoT,
+                    embedded systems, or web application development. Whether you want to talk hardware, React, or
+                    practice Japanese, feel free to drop a message!
+                </p>
+                <div class="contact-info">
+                    <a href="tel:+919944881467" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <span>+91 9944881467</span>
+                    </a>
+                    <a href="mailto:prakatheesh.s2024ece@sece.ac.in" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <span>prakatheesh.s2024ece@sece.ac.in</span>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/prakatheesh12" class="social-btn" aria-label="GitHub" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/prakatheesh-s/" class="social-btn" aria-label="LinkedIn"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Prakatheesh S. <span data-i18n="footer-copy">All rights reserved.</span></p>
+            <p class="footer-tech" data-i18n="footer-credit">Handcrafted with HTML, Vanilla CSS & Vanilla JS</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=7"></script>
+</body>
+
+</html>
